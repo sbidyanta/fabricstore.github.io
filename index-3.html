@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bolt &amp; Weft — Fabric by the Yard</title>
+<meta name="description" content="A small-batch fabric shop. Quilting cottons, linens, wools and silks, cut to the yard.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div id="dataBanner" class="data-banner" role="status" hidden></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="#top">Bolt <span class="amp">&amp;</span> Weft</a>
+    <nav class="cat-nav" id="catNav" aria-label="Fabric categories">
+      <button class="cat-pill is-active" data-filter="all">All bolts</button>
+    </nav>
+    <button class="cart-toggle" id="cartToggle" aria-label="Open cart" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="10" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></svg>
+      <span>Cart</span>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="hero-eyebrow">Est. from one cutting table</p>
+        <h1 class="hero-title">Cut from<br>a good <em>bolt</em>.</h1>
+        <p class="hero-sub">Every fabric here was chosen off the roll — natural fibers, honest weaves, sold by the half-yard so a swatch never goes to waste. No dye lot ever repeats.</p>
+        <a href="#shop" class="btn btn-primary">Browse the bolts</a>
+      </div>
+      <div class="hero-swatches" aria-hidden="true">
+        <div class="swatch-stack">
+          <div class="swatch sw-1"></div>
+          <div class="swatch sw-2"></div>
+          <div class="swatch sw-3"></div>
+          <div class="swatch sw-4"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="shop" id="shop">
+    <div class="wrap">
+      <div class="shop-head">
+        <h2>The bolts on the table today</h2>
+        <p id="resultCount" class="shop-count"></p>
+      </div>
+      <div class="grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <section class="notice">
+    <div class="wrap notice-inner">
+      <h3>How yardage works</h3>
+      <p>Each swatch is priced per yard. Set the length you need in half-yard steps — most garments run 1.5–3 yd, a throw pillow needs about half a yard, a full quilt back is usually 4+. Fabric is cut and won't be restocked mid-bolt, so what you see is what's left on the roll.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>Bolt &amp; Weft — a demo storefront, built for show and tell.</span>
+    <span>Cut Monday–Saturday</span>
+  </div>
+</footer>
+
+<div class="cart-backdrop" id="cartBackdrop"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+  <div class="cart-drawer-head">
+    <h2>Your cutting list</h2>
+    <button class="cart-close" id="cartClose" aria-label="Close cart">&times;</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot">
+    <div class="cart-total-row">
+      <span>Total</span>
+      <span id="cartTotal" class="cart-total-amt">$0.00</span>
+    </div>
+    <button class="btn btn-primary btn-block" id="checkoutBtn">Send to checkout</button>
+    <p class="cart-note">Demo only — no orders are actually placed.</p>
+  </div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
