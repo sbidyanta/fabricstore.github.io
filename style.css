@@ -261,6 +261,7 @@ a{ color:inherit; }
 .add-btn:disabled,
 .yardage-control button:disabled{
   background:var(--line); color:var(--ink-soft); cursor:not-allowed; border-color:var(--line);
+  opacity:0.55; filter:grayscale(35%);
 }
 .add-btn:disabled:hover{ background:var(--line); }
 
