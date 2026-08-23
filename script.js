@@ -12,7 +12,7 @@
    https://docs.google.com/spreadsheets/d/PASTE_THIS_PART/edit
    The sheet must be shared as "Anyone with the link → Viewer".
 ------------------------------------------------------------------- */
-const SHEET_ID = "YOUR_SHEET_ID_HERE";
+const SHEET_ID = "1pUdqF5LE-zusueXa0TxigfEuGnnMhFE-C8PjdOwHjjg";
 const SHEET_TAB = "Inventory"; // must match the tab name at the bottom of the sheet
 
 const SHEET_URL = `https://opensheet.elk.sh/${SHEET_ID}/${SHEET_TAB}`;
